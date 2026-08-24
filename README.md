@@ -9,12 +9,12 @@ Comparar a sobrevida de pacientes em dois tratamentos oncológicos – imunotera
 Uma amostra de 150 pacientes divididos aleatoriamente entre os tratamentos, em idades entre 40 e 80 anos e em diferentes estágios (II, III e IV) do câncer.
 Os dados são, então, modelados com a biblioteca Survival com censura, ou seja,considerando os eventos que não apresentam o desfecho de interesse até o final do experimento. Então, os dados são analisados pela Curva de Kaplan-Meier e com o Modelo de Regressão de Cox, os fatores de risco são identificados.
 
-3.Resultados
+3. Resultados
 
 O gráfico da <b>Curva de Kaplan-Meier</b> indica que a taxa de sobrevida é alta para os dois tratamentos, sendo um pouco maior para a quimioterapia. Após aproximadamente 30 meses, a taxa muda mostrando que a imunoterapia apresenta melhor probabilidade de sobrevida do que a quimioterapia convencional.
 Com a Regressão de Cox, os fatores que afetam são a idade e o estágio em que o câncer se encontra.
 
-4.Discussão e Conclusão
+4. Discussão e Conclusão
 
 Este estudo demonstrou que a quimioterapia tem 17% mais risco de óbito do que imunoterapia e que o câncer nos estágios III e IV tem pior prognóstico do que o II. A idade também parece influenciar nos tratamentos.
 
